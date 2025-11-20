@@ -1,0 +1,20 @@
+# user data
+algnments/
+iqtree_runs/
+absrel_runs/
+backups/
+
+# logs
+*.out
+*.log
+*.ckp.gz
+*.model.gz
+
+# submission logs
+*jobs.tsv
+
+# python cache
+__pycache__/
+*.pyc
+
+.DS_Store
